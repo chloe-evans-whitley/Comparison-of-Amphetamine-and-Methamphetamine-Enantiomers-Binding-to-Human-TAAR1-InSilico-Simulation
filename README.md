@@ -27,10 +27,10 @@ OpenBabel was then used to convert the .pdb file to a .pdbqt file and to adjust 
 
 Molecular docking simulations were performed using POKY DOCK, which utilizes AutoDock Vina (version 1.2.5), to evaluate the predicted binding affinities and binding configurations of (R)-amphetamine, (S)-amphetamine, (R)-methamphetamine, and (S)-methamphetamine to human TAAR1. The optimized ligand structures and prepared TAAR1 receptor structure were used as inputs for the docking simulations. Two docking approaches were used for each ligand: global molecular docking and binding-pocket-focused molecular docking.
 
-##### 3.1 Global Search 
+#### 3.1 Global Search 
 Global molecular docking simulations were performed to investigate potential ligand-binding locations throughout the TAAR1 receptor without restricting the search to the experimentally identified binding pocket. The search box was defined using the 'global' option in POKY DOCK. The binding of all four ligands to TAAR1 was evaluated. The predicted binding affinities and predicted bound structure were saved for each ligand. The predicted bound complexes were visualized in PyMOL to evaluate their spatial distribution and proximity to the experimentally identified methamphetamine-binding pocket. The results from these POKY DOCK simulations can be found in the 03_POKY_DOCK_Results/Global_Search directory. 
 
-##### 3.2 Binding Pocket Focused Search 
+#### 3.2 Binding Pocket Focused Search 
 Binding-pocket-focused molecular docking simulations were performed to investigate the predicted binding affinities and orientations of the four ligands within the experimentally identified methamphetamine-binding pocket of the TAAR1 structure used. The location of the binding pocket was identified using the original methamphetamine-bound TAAR1 structure (PDB ID: 8W87) in PyMOL. The search region was restricted to 20 angstroms surrounding the center of the pocket to investigate the predicted binding affinities and orientations of the four ligands within the experimentally determined binding pocket for methamphetamine. The predicted binding affinities and predicted bound structure were saved for each ligand. The predicted bound complexes were visualized in PyMOL to evaluate their spatial distribution and proximity to the experimentally identified methamphetamine-binding pocket. The results from these POKY DOCK simulations can be found in the 03_POKY_DOCK_Results/Focused_Search directory. 
 
 ## Results and Discussion 
